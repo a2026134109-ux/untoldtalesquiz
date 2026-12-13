@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 2 — The Untold Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="The Untold Tales — voltar ao início">
+      <img src="imagens/logo-untoldtales.png" alt="The Untold Tales — O quiz">
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-sobre" href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-pergunta">
+    <div class="pergunta-imagem">
+      <img src="imagens/fada.png" alt="Ilustração de uma fada alada com vestido esvoaçante.">
+      <p class="credito">Ilustração gerada com IA (OpenAI)</p>
+    </div>
+
+    <form class="pergunta-form" data-pergunta="2" novalidate>
+      <h1 class="pergunta-titulo">
+        <span class="numero-pergunta" aria-hidden="true">2.</span>
+        <span class="texto-pergunta">Uma fada aparece diante de você e oferece um presente mágico. Qual deles escolheria?</span>
+      </h1>
+
+      <fieldset class="alternativas">
+        <legend class="sr-only">Escolha uma alternativa</legend>
+        <button type="button" class="alternativa" data-valor="ursula"><span class="letra">A.</span> Uma poção capaz de transformar qualquer destino.</button>
+        <button type="button" class="alternativa" data-valor="malevola"><span class="letra">B.</span> Um manto que permite desaparecer sempre que desejar.</button>
+        <button type="button" class="alternativa" data-valor="cruella"><span class="letra">C.</span> Um vestido encantado que muda de aparência conforme seu humor.</button>
+        <button type="button" class="alternativa" data-valor="rainha"><span class="letra">D.</span> Uma maçã que conserva para sempre a juventude de quem a come.</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/contexto.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/teste.js"></script>
+</body>
+</html>

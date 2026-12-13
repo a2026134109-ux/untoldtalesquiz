@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 6 — The Untold Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="The Untold Tales — voltar ao início">
+      <img src="imagens/logo-untoldtales.png" alt="The Untold Tales — O quiz">
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-sobre" href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-pergunta">
+    <div class="pergunta-imagem">
+      <img src="imagens/coroa.png" alt="Ilustração de uma coroa ornamentada.">
+      <p class="credito">Ilustração gerada com IA (Gemini)</p>
+    </div>
+
+    <form class="pergunta-form" data-pergunta="6" novalidate>
+      <h1 class="pergunta-titulo">
+        <span class="numero-pergunta" aria-hidden="true">6.</span>
+        <span class="texto-pergunta">Uma profecia anuncia que uma grande transformação está prestes a acontecer em seu reino. Os habitantes estão assustados. Qual é sua reação?</span>
+      </h1>
+
+      <fieldset class="alternativas">
+        <legend class="sr-only">Escolha uma alternativa</legend>
+        <button type="button" class="alternativa" data-valor="rainha"><span class="letra">A.</span> Quero saber como essa mudança afetará a maneira como sou vista.</button>
+        <button type="button" class="alternativa" data-valor="ursula"><span class="letra">B.</span> Toda transformação traz oportunidades. Quero descobrir quais são.</button>
+        <button type="button" class="alternativa" data-valor="malevola"><span class="letra">C.</span> Não tenho medo de mudanças. Tenho medo de viver sem poder ser quem sou.</button>
+        <button type="button" class="alternativa" data-valor="cruella"><span class="letra">D.</span> Tento proteger tudo o que construí antes que seja tarde demais.</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/contexto.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/teste.js"></script>
+</body>
+</html>

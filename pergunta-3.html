@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 3 — The Untold Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="The Untold Tales — voltar ao início">
+      <img src="imagens/logo-untoldtales.png" alt="The Untold Tales — O quiz">
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-sobre" href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-pergunta">
+    <div class="pergunta-imagem">
+      <img src="imagens/relogio.png" alt="Ilustração de um relógio de mesa ornamentado.">
+      <p class="credito">Ilustração gerada com IA (OpenAI)</p>
+    </div>
+
+    <form class="pergunta-form" data-pergunta="3" novalidate>
+      <h1 class="pergunta-titulo">
+        <span class="numero-pergunta" aria-hidden="true">3.</span>
+        <span class="texto-pergunta">Durante um baile no palácio, o relógio anuncia meia-noite. Todos correm para deixar o salão, mas você decide ficar. O que faz?</span>
+      </h1>
+
+      <fieldset class="alternativas">
+        <legend class="sr-only">Escolha uma alternativa</legend>
+        <button type="button" class="alternativa" data-valor="ursula"><span class="letra">A.</span> Aproveito a oportunidade para descobrir os segredos da corte.</button>
+        <button type="button" class="alternativa" data-valor="rainha"><span class="letra">B.</span> Procuro descobrir quem ainda está admirando minha presença.</button>
+        <button type="button" class="alternativa" data-valor="malevola"><span class="letra">C.</span> Encontro um canto tranquilo para observar a festa de longe.</button>
+        <button type="button" class="alternativa" data-valor="cruella"><span class="letra">D.</span> Tento prolongar a noite. Não gosto de ver momentos especiais chegarem ao fim.</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/contexto.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/teste.js"></script>
+</body>
+</html>

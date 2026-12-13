@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 4 — The Untold Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="The Untold Tales — voltar ao início">
+      <img src="imagens/logo-untoldtales.png" alt="The Untold Tales — O quiz">
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-sobre" href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-pergunta">
+    <div class="pergunta-imagem">
+      <img src="imagens/mao-magica.png" alt="Ilustração de uma mão com braceletes a lançar magia.">
+      <p class="credito">Ilustração gerada com IA (OpenAI)</p>
+    </div>
+
+    <form class="pergunta-form" data-pergunta="4" novalidate>
+      <h1 class="pergunta-titulo">
+        <span class="numero-pergunta" aria-hidden="true">4.</span>
+        <span class="texto-pergunta">Uma bruxa oferece a você um lugar no conselho das feiticeiras mais poderosas do reino. Mas existe uma condição: será preciso abandonar algo de sua antiga vida. O que seria mais difícil deixar para trás?</span>
+      </h1>
+
+      <fieldset class="alternativas">
+        <legend class="sr-only">Escolha uma alternativa</legend>
+        <button type="button" class="alternativa" data-valor="cruella"><span class="letra">A.</span> A maneira única como me expresso e sou reconhecida.</button>
+        <button type="button" class="alternativa" data-valor="malevola"><span class="letra">B.</span> O silêncio e a liberdade de viver no meu próprio ritmo.</button>
+        <button type="button" class="alternativa" data-valor="ursula"><span class="letra">C.</span> A possibilidade de experimentar novos caminhos.</button>
+        <button type="button" class="alternativa" data-valor="rainha"><span class="letra">D.</span> A imagem que construí de mim mesma.</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/contexto.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/teste.js"></script>
+</body>
+</html>

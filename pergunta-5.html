@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 5 — The Untold Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="The Untold Tales — voltar ao início">
+      <img src="imagens/logo-untoldtales.png" alt="The Untold Tales — O quiz">
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-sobre" href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-pergunta">
+    <div class="pergunta-imagem">
+      <img src="imagens/arvore-desejos.png" alt="Ilustração de uma floresta encantada com uma árvore que realiza desejos.">
+      <p class="credito">Ilustração gerada com IA (OpenAI)</p>
+    </div>
+
+    <form class="pergunta-form" data-pergunta="5" novalidate>
+      <h1 class="pergunta-titulo">
+        <span class="numero-pergunta" aria-hidden="true">5.</span>
+        <span class="texto-pergunta">Em uma floresta encantada, você encontra uma árvore que realiza desejos. Ao tocar seu tronco, ela pergunta: "Se pudesse mudar uma única coisa em sua história, o que escolheria?"</span>
+      </h1>
+
+      <fieldset class="alternativas">
+        <legend class="sr-only">Escolha uma alternativa</legend>
+        <button type="button" class="alternativa" data-valor="rainha"><span class="letra">A.</span> Nunca mais duvidar da minha própria beleza.</button>
+        <button type="button" class="alternativa" data-valor="ursula"><span class="letra">B.</span> Ter o poder de transformar qualquer situação a meu favor.</button>
+        <button type="button" class="alternativa" data-valor="malevola"><span class="letra">C.</span> Nunca mais precisar me sacrificar para agradar os outros.</button>
+        <button type="button" class="alternativa" data-valor="cruella"><span class="letra">D.</span> Poder expressar tudo o que sinto sem ser julgada.</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/contexto.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/teste.js"></script>
+</body>
+</html>
